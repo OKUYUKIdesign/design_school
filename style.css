@@ -1968,3 +1968,7 @@ a.form-cta:hover { color: var(--ink); transform: translateY(-2px); box-shadow: 0
 .toc-head { grid-template-columns: minmax(2rem, auto) minmax(0, 1fr); }
 .toc-no { white-space: nowrap; }
 .topic-steps:has(li:only-child), .topic-no:empty { display: none; }
+
+/* 12：発表用の1ページの図 */
+.b3-sheet { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.b3-text { grid-column: 1 / -1; min-height: 64px; border-radius: 6px; border: 2px dashed var(--rule); background: var(--paper); display: grid; place-items: center; font-size: var(--fs-sm); font-weight: 700; color: var(--mute); text-align: center; padding: 8px; }
