@@ -1957,3 +1957,13 @@ a.form-cta:hover { color: var(--ink); transform: translateY(-2px); box-shadow: 0
 }
 .kfacts + .note { margin-top: 16px; }
 .el-list.sched > div { grid-template-columns: 8rem minmax(0, 1fr); }
+
+/* 08–09 */
+.fixes.from4 { counter-reset: fx 3; }
+.ex2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 40px; }
+.ex2 .chk-link { margin: 0; }
+@media (max-width: 640px) { .ex2 { grid-template-columns: minmax(0, 1fr); } }
+.fixes + .note { margin-top: 16px; }
+.cc-no { width: auto; min-width: 44px; padding: 0 10px; white-space: nowrap; justify-self: start; }
+.toc-head { grid-template-columns: minmax(2rem, auto) minmax(0, 1fr); }
+.toc-no { white-space: nowrap; }
